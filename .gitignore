@@ -1,0 +1,17 @@
+# Local environment and generated application files
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

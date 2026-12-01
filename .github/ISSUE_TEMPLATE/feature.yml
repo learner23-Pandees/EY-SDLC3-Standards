@@ -1,0 +1,39 @@
+name: Feature request
+description: Propose a user outcome and testable change.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: Who needs what, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome and acceptance criteria
+      description: List observable behaviors that demonstrate success.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and exclusions
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Data, security, compatibility, and operational considerations
+      description: Include known risks and open decisions; write "unknown" if not assessed.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Proposed verification
+      description: What tests or evidence would show the criteria are met?
+    validations:
+      required: true
